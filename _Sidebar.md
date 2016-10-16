@@ -1,7 +1,7 @@
 # About ConnectReddit
 
 * [Home](https://github.com/markekraus/ConnectReddit/wiki)
-* [Reddit API Endpoint Mappings(https://github.com/markekraus/ConnectReddit/wiki/Reddit-API-Endpoint-Mappings)
+* [Reddit API Endpoint Mappings](https://github.com/markekraus/ConnectReddit/wiki/Reddit-API-Endpoint-Mappings)
 
 # Cmdlet Docummentation
 ## Account 
