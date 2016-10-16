@@ -15,4 +15,4 @@
 
 | Reddit API Endpoint | ConnectReddit Cmdlet | Code |
 | --- | --- | --- |
-| [/user/username/about](https://www.reddit.com/dev/api/#GET_user_{username}_about) | Get-RedditUser | [Code](../blob/master/user/Get-RedditUser.ps1) |
+| [/user/username/about](https://www.reddit.com/dev/api/#GET_user_{username}_about) | Get-RedditUser | [Code](../blob/master/Users/Get-RedditUser.ps1) |
